@@ -84,27 +84,15 @@ A four-developer team working with professional development practices:
 
 ---
 
-## Screenshots
-
-<!-- TODO: add screenshots or a short demo GIF of the editor (only with the organization's approval, and without sensitive data). -->
-
-| Workflow editor | Node Inspector |
-|---|---|
-| _screenshot coming soon_ | _screenshot coming soon_ |
-
----
 
 ## What I learned
 
-<!-- TODO: write 2–3 points in your own words. Examples to adapt:
-- Designing state for an interactive editor, where undo/redo and dirty state must stay consistent
-- Working with a graph library and keeping UI state and server state in sync
-- Working in a team through pull requests and code reviews
--->
-
+- **Designing state for an interactive editor:** keeping undo/redo, change tracking and dirty state consistent across every user action.
+- **Working with a graph library:** managing nodes and edges in React Flow, and keeping the editor's state in sync with the server.
+- **Professional team workflow:** feature branches, pull requests and code reviews in a four-developer team.
 ---
 
 ## Author
 
 **Tamar Drain**, Software Developer
-<!-- TODO: add LinkedIn URL -->
+[GitHub](https://github.com/tamardrain)
